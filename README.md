@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&amp;height=190&amp;color=0B1220&amp;text=Youness%20Sbia&amp;fontColor=F4F7FA&amp;fontSize=48&amp;fontAlignY=44&amp;desc=AI%20%26%20CS%20ENGINEERING%20%7C%20AUTOMATION%20%26%20APPLIED%20AI&amp;descAlignY=70&amp;descSize=15&amp;descColor=42D3B4" alt="Youness Sbia — AI, computer science, automation and applied AI" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&amp;height=190&amp;color=0B1220&amp;text=Youness%20Sbia&amp;fontColor=F4F7FA&amp;fontSize=48&amp;fontAlignY=44&amp;desc=AI%20AND%20CS%20ENGINEERING%20%7C%20AUTOMATION%20%7C%20APPLIED%20AI&amp;descAlignY=70&amp;descSize=15&amp;descColor=42D3B4" alt="Youness Sbia — AI and computer science, automation and applied AI" />
 </p>
 
 <p align="center"><strong>I turn AI and automation into useful, production-ready systems.</strong></p>
