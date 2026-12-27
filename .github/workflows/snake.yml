@@ -26,10 +26,9 @@ jobs:
             dist/github-contribution-grid-snake-dark.svg?color_snake=%2342D3B4&color_dots=%230B1220,%23182B31,%23275F5A,%23358F7D,%2342D3B4
 
       - name: Publish snake assets to output branch
-        uses: crazy-max/ghaction-github-pages@v3.2.1
+        uses: peaceiris/actions-gh-pages@v4
         with:
-          target_branch: output
-          build_dir: dist
-          jekyll: false
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          publish_branch: output
+          publish_dir: dist
+          enable_jekyll: false
+          github_token: ${{ secrets.GITHUB_TOKEN }}
