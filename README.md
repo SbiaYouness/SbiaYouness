@@ -56,19 +56,20 @@
 ## AI / Agents / Automation
 
 <div align="center">
-  <p><sub>AI &amp; AGENT SYSTEMS</sub><br />
-    <img height="40" src="https://skillicons.dev/icons?i=python,typescript&amp;theme=dark" alt="Python and TypeScript" /><br />
-    <img src="https://img.shields.io/badge/Claude_API-0B1220?style=flat-square&amp;logo=anthropic&amp;logoColor=42D3B4" alt="Claude API" />
-    <img src="https://img.shields.io/badge/RAG-0B1220?style=flat-square&amp;logoColor=42D3B4" alt="Retrieval-augmented generation" />
-  </p>
-  <p><sub>AUTOMATION &amp; ORCHESTRATION</sub><br />
-    <img height="40" src="https://skillicons.dev/icons?i=n8n&amp;theme=dark" alt="n8n" /><br />
-    <img src="https://img.shields.io/badge/Webhooks-0B1220?style=flat-square&amp;logoColor=42D3B4" alt="Webhooks" />
-    <img src="https://img.shields.io/badge/Oracle_Cloud-0B1220?style=flat-square&amp;logo=oracle&amp;logoColor=42D3B4" alt="Oracle Cloud" />
-  </p>
-  <p><sub>DATA &amp; INFRASTRUCTURE</sub><br />
-    <img height="40" src="https://skillicons.dev/icons?i=postgres,linux&amp;theme=dark" alt="PostgreSQL and Linux" />
-  </p>
+  <sub>AI &amp; AGENT SYSTEMS</sub><br />
+  <img src="https://img.shields.io/badge/Python-0B1220?style=flat-square&amp;logo=python&amp;logoColor=42D3B4" alt="Python" />
+  <img src="https://img.shields.io/badge/TypeScript-0B1220?style=flat-square&amp;logo=typescript&amp;logoColor=42D3B4" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Claude_API-0B1220?style=flat-square&amp;logo=anthropic&amp;logoColor=42D3B4" alt="Claude API" />
+  <img src="https://img.shields.io/badge/RAG-0B1220?style=flat-square&amp;logoColor=42D3B4" alt="Retrieval-augmented generation" />
+  <br /><br />
+  <sub>AUTOMATION &amp; ORCHESTRATION</sub><br />
+  <img src="https://img.shields.io/badge/n8n-0B1220?style=flat-square&amp;logo=n8n&amp;logoColor=42D3B4" alt="n8n" />
+  <img src="https://img.shields.io/badge/Webhooks-0B1220?style=flat-square&amp;logoColor=42D3B4" alt="Webhooks" />
+  <br /><br />
+  <sub>DATA &amp; INFRASTRUCTURE</sub><br />
+  <img src="https://img.shields.io/badge/PostgreSQL-0B1220?style=flat-square&amp;logo=postgresql&amp;logoColor=42D3B4" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/Oracle_Cloud-0B1220?style=flat-square&amp;logo=oracle&amp;logoColor=42D3B4" alt="Oracle Cloud" />
+  <img src="https://img.shields.io/badge/Linux-0B1220?style=flat-square&amp;logo=linux&amp;logoColor=42D3B4" alt="Linux" />
 </div>
 
 ---
