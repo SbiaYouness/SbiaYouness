@@ -37,7 +37,7 @@
 
 <p align="center"><sub>THE LONG GAME, MEASURED IN COMMITS</sub></p>
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=SbiaYouness&amp;theme=tokyonight&amp;hide_border=true&amp;background=0B1220&amp;border=0B1220&amp;ring=42D3B4&amp;fire=42D3B4&amp;currStreakLabel=42D3B4&amp;sideLabels=AEBFCC&amp;dates=AEBFCC" alt="Youness Sbia's GitHub contribution streak" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=SbiaYouness&amp;theme=tokyonight&amp;hide_border=true&amp;background=0B1220&amp;border=0B1220&amp;ring=42D3B4&amp;fire=42D3B4&amp;currStreakLabel=42D3B4&amp;currStreakNum=42D3B4&amp;sideNums=42D3B4&amp;sideLabels=AEBFCC&amp;dates=AEBFCC" alt="Youness Sbia's GitHub contribution streak" />
 </p>
 
 <p align="center"><sub>REPOSITORY SIGNAL &nbsp;·&nbsp; LANGUAGE MIX</sub></p>
