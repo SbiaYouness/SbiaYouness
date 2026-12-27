@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="275" viewBox="0 0 1000 275">
+<defs>
+<linearGradient id="area" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="#42D3B4" stop-opacity="0.34"/>
+<stop offset="100%" stop-color="#42D3B4" stop-opacity="0.02"/>
+</linearGradient>
+</defs>
+<rect width="1000" height="275" rx="10" fill="#0B1220"/>
+<text x="32" y="36" fill="#42D3B4" font-family="Inter,Arial,sans-serif" font-size="17" font-weight="600">Contribution activity</text>
+<text x="32" y="56" fill="#AEBFCC" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="400">GitHub contributions · past 12 months</text>
+<text x="950" y="43" fill="#F4F7FA" font-family="Inter,Arial,sans-serif" font-size="24" font-weight="600">159</text>
+<text x="950" y="59" fill="#AEBFCC" font-family="monospace" font-size="9" font-weight="400">TOTAL</text>
+<line x1="56" y1="224.0" x2="970" y2="224.0" stroke="#142638" stroke-width="1"/>
+<text x="44" y="228" fill="#AEBFCC" font-family="monospace" font-size="10" font-weight="400">0</text>
+<line x1="56" y1="152.0" x2="970" y2="152.0" stroke="#142638" stroke-width="1"/>
+<text x="44" y="156.0" fill="#AEBFCC" font-family="monospace" font-size="10" font-weight="400">8</text>
+<line x1="56" y1="80.0" x2="970" y2="80.0" stroke="#142638" stroke-width="1"/>
+<text x="44" y="84" fill="#AEBFCC" font-family="monospace" font-size="10" font-weight="400">17</text>
+<path d="M 56.0 224 56.0 105.4 L 73.6 224.0 L 91.2 224.0 L 108.7 224.0 L 126.3 224.0 L 143.9 224.0 L 161.5 224.0 L 179.0 224.0 L 196.6 224.0 L 214.2 224.0 L 231.8 173.2 L 249.3 224.0 L 266.9 224.0 L 284.5 190.1 L 302.1 198.6 L 319.7 122.4 L 337.2 139.3 L 354.8 224.0 L 372.4 181.6 L 390.0 156.2 L 407.5 224.0 L 425.1 80.0 L 442.7 139.3 L 460.3 224.0 L 477.8 164.7 L 495.4 215.5 L 513.0 224.0 L 530.6 224.0 L 548.2 224.0 L 565.7 147.8 L 583.3 224.0 L 600.9 224.0 L 618.5 198.6 L 636.0 215.5 L 653.6 224.0 L 671.2 224.0 L 688.8 224.0 L 706.3 224.0 L 723.9 224.0 L 741.5 224.0 L 759.1 224.0 L 776.7 224.0 L 794.2 224.0 L 811.8 224.0 L 829.4 224.0 L 847.0 224.0 L 864.5 122.4 L 882.1 181.6 L 899.7 113.9 L 917.3 224.0 L 934.8 224.0 L 952.4 156.2 L 970.0 130.8 L 970.0 224 Z" fill="url(#area)"/>
+<path d="M 56.0 105.4 L 73.6 224.0 L 91.2 224.0 L 108.7 224.0 L 126.3 224.0 L 143.9 224.0 L 161.5 224.0 L 179.0 224.0 L 196.6 224.0 L 214.2 224.0 L 231.8 173.2 L 249.3 224.0 L 266.9 224.0 L 284.5 190.1 L 302.1 198.6 L 319.7 122.4 L 337.2 139.3 L 354.8 224.0 L 372.4 181.6 L 390.0 156.2 L 407.5 224.0 L 425.1 80.0 L 442.7 139.3 L 460.3 224.0 L 477.8 164.7 L 495.4 215.5 L 513.0 224.0 L 530.6 224.0 L 548.2 224.0 L 565.7 147.8 L 583.3 224.0 L 600.9 224.0 L 618.5 198.6 L 636.0 215.5 L 653.6 224.0 L 671.2 224.0 L 688.8 224.0 L 706.3 224.0 L 723.9 224.0 L 741.5 224.0 L 759.1 224.0 L 776.7 224.0 L 794.2 224.0 L 811.8 224.0 L 829.4 224.0 L 847.0 224.0 L 864.5 122.4 L 882.1 181.6 L 899.7 113.9 L 917.3 224.0 L 934.8 224.0 L 952.4 156.2 L 970.0 130.8" fill="none" stroke="#42D3B4" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2150" stroke-dashoffset="2150">
+<animate attributeName="stroke-dashoffset" from="2150" to="0" dur="1.8s" fill="freeze"/>
+</path>
+<circle cx="970.0" cy="130.8" r="4" fill="#42D3B4">
+<animate attributeName="r" values="3;5;3" dur="2.6s" repeatCount="indefinite"/>
+<animate attributeName="opacity" values="1;0.65;1" dur="2.6s" repeatCount="indefinite"/>
+</circle>
+<text x="56" y="248" fill="#AEBFCC" font-family="Inter,Arial,sans-serif" font-size="10" font-weight="400">Jan</text>
+<text x="144" y="248" fill="#AEBFCC" font-family="Inter,Arial,sans-serif" font-size="10" font-weight="400">Feb</text>
+<text x="214" y="248" fill="#AEBFCC" font-family="Inter,Arial,sans-serif" font-size="10" font-weight="400">Mar</text>
+<text x="284" y="248" fill="#AEBFCC" font-family="Inter,Arial,sans-serif" font-size="10" font-weight="400">Apr</text>
+<text x="355" y="248" fill="#AEBFCC" font-family="Inter,Arial,sans-serif" font-size="10" font-weight="400">May</text>
+<text x="443" y="248" fill="#AEBFCC" font-family="Inter,Arial,sans-serif" font-size="10" font-weight="400">Jun</text>
+<text x="513" y="248" fill="#AEBFCC" font-family="Inter,Arial,sans-serif" font-size="10" font-weight="400">Jul</text>
+<text x="583" y="248" fill="#AEBFCC" font-family="Inter,Arial,sans-serif" font-size="10" font-weight="400">Aug</text>
+<text x="671" y="248" fill="#AEBFCC" font-family="Inter,Arial,sans-serif" font-size="10" font-weight="400">Sep</text>
+<text x="742" y="248" fill="#AEBFCC" font-family="Inter,Arial,sans-serif" font-size="10" font-weight="400">Oct</text>
+<text x="829" y="248" fill="#AEBFCC" font-family="Inter,Arial,sans-serif" font-size="10" font-weight="400">Nov</text>
+<text x="900" y="248" fill="#AEBFCC" font-family="Inter,Arial,sans-serif" font-size="10" font-weight="400">Dec</text>
+</svg>
