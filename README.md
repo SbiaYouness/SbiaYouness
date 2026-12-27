@@ -40,45 +40,36 @@
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=SbiaYouness&amp;theme=tokyonight&amp;hide_border=true&amp;background=0B1220&amp;border=0B1220&amp;ring=42D3B4&amp;fire=42D3B4&amp;currStreakLabel=42D3B4&amp;sideLabels=AEBFCC&amp;dates=AEBFCC" alt="Youness Sbia's GitHub contribution streak" />
 </p>
 
-<table>
-  <tr>
-    <td align="center" width="50%">
-      <img src="https://github-readme-stats.vercel.app/api?username=SbiaYouness&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;bg_color=0B1220&amp;title_color=42D3B4&amp;text_color=AEBFCC&amp;icon_color=42D3B4&amp;border_color=0B1220" alt="Youness Sbia's GitHub statistics" />
-    </td>
-    <td align="center" width="50%">
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SbiaYouness&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true&amp;bg_color=0B1220&amp;title_color=42D3B4&amp;text_color=AEBFCC&amp;icon_color=42D3B4&amp;border_color=0B1220&amp;langs_count=8" alt="Youness Sbia's most-used programming languages" />
-    </td>
-  </tr>
-</table>
-
+<p align="center"><sub>REPOSITORY SIGNAL &nbsp;·&nbsp; LANGUAGE MIX</sub></p>
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=SbiaYouness&amp;theme=tokyonight&amp;hide_border=true&amp;bg_color=0B1220&amp;color=AEBFCC&amp;line=42D3B4&amp;point=42D3B4&amp;area=true&amp;area_color=42D3B4&amp;custom_title=Contribution%20Activity" alt="Youness Sbia's GitHub contribution activity graph" />
+  <a href="https://github.com/SbiaYouness"><img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=SbiaYouness&amp;theme=tokyonight&amp;bg_color=0B1220&amp;title_color=42D3B4&amp;text_color=AEBFCC&amp;icon_color=42D3B4&amp;border_color=0B1220&amp;animation=load" alt="Animated GitHub statistics for Youness Sbia" /></a>
+  <a href="https://github.com/SbiaYouness"><img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=SbiaYouness&amp;theme=tokyonight&amp;bg_color=0B1220&amp;title_color=42D3B4&amp;text_color=AEBFCC&amp;icon_color=42D3B4&amp;border_color=0B1220&amp;animation=load" alt="Animated language distribution across Youness Sbia's repositories" /></a>
+</p>
+
+<p align="center"><sub>CONTRIBUTION ACTIVITY &nbsp;·&nbsp; 12-MONTH VIEW</sub></p>
+<p align="center">
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=SbiaYouness&amp;theme=tokyonight&amp;bg_color=0B1220&amp;title_color=42D3B4&amp;text_color=AEBFCC&amp;icon_color=42D3B4&amp;border_color=0B1220&amp;chart_color=42D3B4&amp;animation=draw" alt="Animated full-width GitHub contribution activity and profile summary for Youness Sbia" />
 </p>
 
 ---
 
 ## 03 &nbsp; / &nbsp; AI, Agents & Automation Stack
 
-<p align="center"><sub>AI &amp; AGENT SYSTEMS</sub></p>
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-0B1220?style=flat-square&amp;logo=python&amp;logoColor=42D3B4" alt="Python" />
-  <img src="https://img.shields.io/badge/Claude_API-0B1220?style=flat-square&amp;logo=anthropic&amp;logoColor=42D3B4" alt="Claude API" />
-  <img src="https://img.shields.io/badge/RAG-0B1220?style=flat-square&amp;logoColor=42D3B4" alt="Retrieval-augmented generation" />
-</p>
-
-<p align="center"><sub>AUTOMATION &amp; ORCHESTRATION</sub></p>
-<p align="center">
-  <img src="https://img.shields.io/badge/n8n-0B1220?style=flat-square&amp;logo=n8n&amp;logoColor=42D3B4" alt="n8n" />
-  <img src="https://img.shields.io/badge/Webhooks-0B1220?style=flat-square&amp;logoColor=42D3B4" alt="Webhooks" />
-  <img src="https://img.shields.io/badge/TypeScript-0B1220?style=flat-square&amp;logo=typescript&amp;logoColor=42D3B4" alt="TypeScript" />
-</p>
-
-<p align="center"><sub>DATA &amp; INFRASTRUCTURE</sub></p>
-<p align="center">
-  <img src="https://img.shields.io/badge/PostgreSQL-0B1220?style=flat-square&amp;logo=postgresql&amp;logoColor=42D3B4" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/Oracle_Cloud-0B1220?style=flat-square&amp;logo=oracle&amp;logoColor=42D3B4" alt="Oracle Cloud" />
-  <img src="https://img.shields.io/badge/Linux-0B1220?style=flat-square&amp;logo=linux&amp;logoColor=42D3B4" alt="Linux" />
-</p>
+<div align="center">
+  <p><sub>01 &nbsp; / &nbsp; AI &amp; AGENT SYSTEMS</sub><br />
+    <img height="56" src="https://skillicons.dev/icons?i=python,typescript&amp;theme=dark" alt="Python and TypeScript" /><br />
+    <img src="https://img.shields.io/badge/Claude_API-0B1220?style=flat-square&amp;logo=anthropic&amp;logoColor=42D3B4" alt="Claude API" />
+    <img src="https://img.shields.io/badge/RAG-0B1220?style=flat-square&amp;logoColor=42D3B4" alt="Retrieval-augmented generation" />
+  </p>
+  <p><sub>02 &nbsp; / &nbsp; AUTOMATION &amp; ORCHESTRATION</sub><br />
+    <img height="56" src="https://skillicons.dev/icons?i=n8n&amp;theme=dark" alt="n8n" /><br />
+    <img src="https://img.shields.io/badge/Webhooks-0B1220?style=flat-square&amp;logoColor=42D3B4" alt="Webhooks" />
+    <img src="https://img.shields.io/badge/Oracle_Cloud-0B1220?style=flat-square&amp;logo=oracle&amp;logoColor=42D3B4" alt="Oracle Cloud" />
+  </p>
+  <p><sub>03 &nbsp; / &nbsp; DATA &amp; INFRASTRUCTURE</sub><br />
+    <img height="56" src="https://skillicons.dev/icons?i=postgres,linux&amp;theme=dark" alt="PostgreSQL and Linux" />
+  </p>
+</div>
 
 ---
 
@@ -89,16 +80,16 @@
     <td width="50%" valign="top">
       <sub>01 &nbsp; / &nbsp; IN THE FIELD</sub><br /><br />
       <a href="https://github.com/SbiaYouness/bacplus-whatsapp-bot"><strong>BACPLUS — WHATSAPP AI ASSISTANT ↗</strong></a><br /><br />
-      A multilingual academic-orientation assistant for Moroccan students. It retrieves grounded answers from a curated university knowledge base and carries the conversation across WhatsApp.<br /><br />
-      <sub>62 SOURCE DOCUMENTS &nbsp;·&nbsp; 531 SEARCHABLE VECTORS &nbsp;·&nbsp; FR / AR / EN</sub><br /><br />
+      Multilingual WhatsApp academic guidance, grounded in a curated RAG knowledge base.<br /><br />
+      <sub>62 DOCS &nbsp;·&nbsp; 531 VECTORS &nbsp;·&nbsp; FR / AR / EN</sub><br /><br />
       <img src="https://img.shields.io/badge/n8n-0B1220?style=flat-square&amp;logo=n8n&amp;logoColor=42D3B4" alt="Built with n8n" />
       <img src="https://img.shields.io/badge/RAG-0B1220?style=flat-square&amp;logoColor=42D3B4" alt="Retrieval-augmented generation" />
     </td>
     <td width="50%" valign="top">
       <sub>02 &nbsp; / &nbsp; AUTOMATION</sub><br /><br />
       <a href="https://github.com/SbiaYouness/Lyrics-automation-V2"><strong>LYRICS AUTOMATION ↗</strong></a><br /><br />
-      A modular pipeline for synchronized lyrics, music assets, and publishing metadata—built to turn repetitive release steps into a repeatable workflow.<br /><br />
-      <sub>PIPELINE DESIGN &nbsp;·&nbsp; MEDIA WORKFLOWS</sub><br /><br />
+      A TypeScript pipeline for synchronized lyrics, music assets, and repeatable publishing workflows.<br /><br />
+      <sub>MEDIA AUTOMATION &nbsp;·&nbsp; WORKFLOW DESIGN</sub><br /><br />
       <img src="https://img.shields.io/badge/TypeScript-0B1220?style=flat-square&amp;logo=typescript&amp;logoColor=42D3B4" alt="Built with TypeScript" />
     </td>
   </tr>
@@ -106,7 +97,7 @@
     <td width="50%" valign="top">
       <sub>03 &nbsp; / &nbsp; NETWORK SYSTEMS</sub><br /><br />
       <a href="https://github.com/SbiaYouness/Project-RO-Reseau-SD-WAN"><strong>SD-WAN ROUTING ↗</strong></a><br /><br />
-      Low-latency route optimization using graph theory and Dijkstra, with OSPF routing simulation across a Moroccan-city network.
+      Dijkstra route optimization and OSPF simulation across a Moroccan-city SD-WAN.
       <br /><br />
       <sub>SHORTEST PATH &nbsp;·&nbsp; OUTAGE SIMULATION</sub><br /><br />
       <img src="https://img.shields.io/badge/Python-0B1220?style=flat-square&amp;logo=python&amp;logoColor=42D3B4" alt="Built with Python" />
@@ -114,7 +105,7 @@
     <td width="50%" valign="top">
       <sub>04 &nbsp; / &nbsp; VISUAL PLAYGROUND</sub><br /><br />
       <a href="https://github.com/SbiaYouness/game-fractals-STAND"><strong>FRACTAL GAME ↗</strong></a><br /><br />
-      An interactive browser-based exploration of fractal visuals. Sometimes the best debugging session is zooming in until the pattern appears.
+      An interactive fractal playground for the moments when debugging means zooming in.
       <br /><br />
       <sub>INTERACTIVE &nbsp;·&nbsp; BROWSER-BASED</sub><br /><br />
       <img src="https://img.shields.io/badge/HTML-0B1220?style=flat-square&amp;logo=html5&amp;logoColor=42D3B4" alt="Built with HTML" />
