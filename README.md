@@ -7,9 +7,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/SbiaYouness"><img src="https://img.shields.io/badge/GitHub-Follow-42D3B4?style=for-the-badge&amp;logo=github&amp;logoColor=42D3B4&amp;labelColor=0B1220" alt="Follow Youness on GitHub" /></a>
-  <a href="https://linkedin.com/in/younesssbia"><img src="https://img.shields.io/badge/LinkedIn-Connect-42D3B4?style=for-the-badge&amp;logo=linkedin&amp;logoColor=42D3B4&amp;labelColor=0B1220" alt="Connect with Youness on LinkedIn" /></a>
-  <a href="mailto:younesssbia@outlook.com"><img src="https://img.shields.io/badge/Email-Say%20hello-42D3B4?style=for-the-badge&amp;logo=gmail&amp;logoColor=42D3B4&amp;labelColor=0B1220" alt="Email Youness Sbia" /></a>
+  <a href="https://github.com/SbiaYouness"><img src="https://img.shields.io/badge/GitHub-Profile-0B1220?style=flat-square&amp;logo=github&amp;logoColor=42D3B4&amp;labelColor=0B1220" alt="GitHub profile" /></a>
+  <a href="https://linkedin.com/in/younesssbia"><img src="https://img.shields.io/badge/LinkedIn-Profile-0B1220?style=flat-square&amp;logo=linkedin&amp;logoColor=42D3B4&amp;labelColor=0B1220" alt="LinkedIn profile" /></a>
+  <a href="mailto:younesssbia@outlook.com"><img src="https://img.shields.io/badge/Email-Contact-0B1220?style=flat-square&amp;logo=gmail&amp;logoColor=42D3B4&amp;labelColor=0B1220" alt="Email Youness Sbia" /></a>
 </p>
 
 <p align="center">
@@ -18,7 +18,7 @@
 
 ---
 
-## 01 &nbsp; / &nbsp; Agent Telemetry
+## Agent Telemetry / Runtime
 
 > I build useful things at the intersection of AI and automation. I care about the details that make a prototype dependable in the real world.
 
@@ -33,7 +33,7 @@
 
 ---
 
-## 02 &nbsp; / &nbsp; Consistency & Telemetry
+## Consistency / Telemetry
 
 <p align="center"><sub>THE LONG GAME, MEASURED IN COMMITS</sub></p>
 <p align="center">
@@ -53,61 +53,62 @@
 
 ---
 
-## 03 &nbsp; / &nbsp; AI, Agents & Automation Stack
+## AI / Agents / Automation
 
 <div align="center">
-  <p><sub>01 &nbsp; / &nbsp; AI &amp; AGENT SYSTEMS</sub><br />
-    <img height="56" src="https://skillicons.dev/icons?i=python,typescript&amp;theme=dark" alt="Python and TypeScript" /><br />
+  <p><sub>AI &amp; AGENT SYSTEMS</sub><br />
+    <img height="40" src="https://skillicons.dev/icons?i=python,typescript&amp;theme=dark" alt="Python and TypeScript" /><br />
     <img src="https://img.shields.io/badge/Claude_API-0B1220?style=flat-square&amp;logo=anthropic&amp;logoColor=42D3B4" alt="Claude API" />
     <img src="https://img.shields.io/badge/RAG-0B1220?style=flat-square&amp;logoColor=42D3B4" alt="Retrieval-augmented generation" />
   </p>
-  <p><sub>02 &nbsp; / &nbsp; AUTOMATION &amp; ORCHESTRATION</sub><br />
-    <img height="56" src="https://skillicons.dev/icons?i=n8n&amp;theme=dark" alt="n8n" /><br />
+  <p><sub>AUTOMATION &amp; ORCHESTRATION</sub><br />
+    <img height="40" src="https://skillicons.dev/icons?i=n8n&amp;theme=dark" alt="n8n" /><br />
     <img src="https://img.shields.io/badge/Webhooks-0B1220?style=flat-square&amp;logoColor=42D3B4" alt="Webhooks" />
     <img src="https://img.shields.io/badge/Oracle_Cloud-0B1220?style=flat-square&amp;logo=oracle&amp;logoColor=42D3B4" alt="Oracle Cloud" />
   </p>
-  <p><sub>03 &nbsp; / &nbsp; DATA &amp; INFRASTRUCTURE</sub><br />
-    <img height="56" src="https://skillicons.dev/icons?i=postgres,linux&amp;theme=dark" alt="PostgreSQL and Linux" />
+  <p><sub>DATA &amp; INFRASTRUCTURE</sub><br />
+    <img height="40" src="https://skillicons.dev/icons?i=postgres,linux&amp;theme=dark" alt="PostgreSQL and Linux" />
   </p>
 </div>
 
 ---
 
-## 04 &nbsp; / &nbsp; Featured Systems
+## Selected Work / Systems
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <sub>01 &nbsp; / &nbsp; IN THE FIELD</sub><br /><br />
-      <a href="https://github.com/SbiaYouness/bacplus-whatsapp-bot"><strong>BACPLUS — WHATSAPP AI ASSISTANT ↗</strong></a><br /><br />
+      <sub>AI IN THE FIELD</sub><br /><br />
+      <a href="https://github.com/SbiaYouness/bacplus-whatsapp-bot"><strong>BacPlus</strong></a><br />
+      <sub>WHATSAPP AI ASSISTANT</sub><br /><br />
       Multilingual WhatsApp academic guidance, grounded in a curated RAG knowledge base.<br /><br />
       <sub>62 DOCS &nbsp;·&nbsp; 531 VECTORS &nbsp;·&nbsp; FR / AR / EN</sub><br /><br />
       <img src="https://img.shields.io/badge/n8n-0B1220?style=flat-square&amp;logo=n8n&amp;logoColor=42D3B4" alt="Built with n8n" />
       <img src="https://img.shields.io/badge/RAG-0B1220?style=flat-square&amp;logoColor=42D3B4" alt="Retrieval-augmented generation" />
     </td>
     <td width="50%" valign="top">
-      <sub>02 &nbsp; / &nbsp; AUTOMATION</sub><br /><br />
-      <a href="https://github.com/SbiaYouness/Lyrics-automation-V2"><strong>LYRICS AUTOMATION ↗</strong></a><br /><br />
+      <sub>AUTOMATION</sub><br /><br />
+      <a href="https://github.com/SbiaYouness/Lyrics-automation-V2"><strong>Lyrics Automation</strong></a><br />
+      <sub>TYPESCRIPT MEDIA PIPELINE</sub><br /><br />
       A TypeScript pipeline for synchronized lyrics, music assets, and repeatable publishing workflows.<br /><br />
-      <sub>MEDIA AUTOMATION &nbsp;·&nbsp; WORKFLOW DESIGN</sub><br /><br />
       <img src="https://img.shields.io/badge/TypeScript-0B1220?style=flat-square&amp;logo=typescript&amp;logoColor=42D3B4" alt="Built with TypeScript" />
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <sub>03 &nbsp; / &nbsp; NETWORK SYSTEMS</sub><br /><br />
-      <a href="https://github.com/SbiaYouness/Project-RO-Reseau-SD-WAN"><strong>SD-WAN ROUTING ↗</strong></a><br /><br />
+      <sub>NETWORK SYSTEMS</sub><br /><br />
+      <a href="https://github.com/SbiaYouness/Project-RO-Reseau-SD-WAN"><strong>SD-WAN Routing</strong></a><br />
+      <sub>GRAPH THEORY / ROUTE OPTIMIZATION</sub><br /><br />
       Dijkstra route optimization and OSPF simulation across a Moroccan-city SD-WAN.
       <br /><br />
-      <sub>SHORTEST PATH &nbsp;·&nbsp; OUTAGE SIMULATION</sub><br /><br />
       <img src="https://img.shields.io/badge/Python-0B1220?style=flat-square&amp;logo=python&amp;logoColor=42D3B4" alt="Built with Python" />
     </td>
     <td width="50%" valign="top">
-      <sub>04 &nbsp; / &nbsp; VISUAL PLAYGROUND</sub><br /><br />
-      <a href="https://github.com/SbiaYouness/game-fractals-STAND"><strong>FRACTAL GAME ↗</strong></a><br /><br />
+      <sub>VISUAL PLAYGROUND</sub><br /><br />
+      <a href="https://github.com/SbiaYouness/game-fractals-STAND"><strong>Fractal Game</strong></a><br />
+      <sub>GENERATIVE VISUALS / WEB</sub><br /><br />
       An interactive fractal playground for the moments when debugging means zooming in.
       <br /><br />
-      <sub>INTERACTIVE &nbsp;·&nbsp; BROWSER-BASED</sub><br /><br />
       <img src="https://img.shields.io/badge/HTML-0B1220?style=flat-square&amp;logo=html5&amp;logoColor=42D3B4" alt="Built with HTML" />
     </td>
   </tr>
@@ -115,7 +116,7 @@
 
 ---
 
-## 05 &nbsp; / &nbsp; Contribution Snake
+## Contribution Snake / Daily Loop
 
 <p align="center">
   <picture>
@@ -126,6 +127,6 @@
 </p>
 
 <p align="center">
-  <sub>OPEN TO IT &amp; AUTOMATION OPPORTUNITIES</sub><br />
-  <a href="mailto:younesssbia@outlook.com"><strong>Have a good problem? Let’s talk ↗</strong></a>
+  <sub>CONTACT / AI &amp; AUTOMATION</sub><br />
+  <a href="mailto:younesssbia@outlook.com">younesssbia@outlook.com</a>
 </p>
