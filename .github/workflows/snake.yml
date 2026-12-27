@@ -1,0 +1,35 @@
+name: Generate contribution snake
+
+on:
+  schedule:
+    - cron: "30 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Checkout profile repository
+        uses: actions/checkout@v4
+
+      - name: Generate light and dark contribution snakes
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: SbiaYouness
+          outputs: |
+            dist/github-contribution-grid-snake.svg?color_snake=%2342D3B4&color_dots=%230B1220,%23F2F7FA,%23BFEBDD,%237DD8BD,%2342D3B4
+            dist/github-contribution-grid-snake-dark.svg?color_snake=%2342D3B4&color_dots=%230B1220,%23182B31,%23275F5A,%23358F7D,%2342D3B4
+
+      - name: Publish snake assets to output branch
+        uses: crazy-max/ghaction-github-pages@v3.2.1
+        with:
+          target_branch: output
+          build_dir: dist
+          jekyll: false
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
