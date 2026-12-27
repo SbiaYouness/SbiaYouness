@@ -16,7 +16,10 @@
   <path fill="url(#grid)" d="M0 0h1200v340H0z"/>
   <path d="M748 354c-51-99-29-207 37-276 57-59 144-77 221-42 76 34 127 115 120 194-7 87-67 158-151 181" stroke="url(#stroke)" stroke-width="1.5"/>
   <path d="M818 350c-37-72-20-150 28-200 41-42 103-55 158-30 54 25 90 82 85 139-5 63-49 113-109 130" stroke="#42D3B4" stroke-opacity="0.25"/>
-  <circle cx="1017" cy="109" r="5" fill="#42D3B4"/>
+  <circle cx="1017" cy="109" r="5" fill="#42D3B4">
+    <animate attributeName="r" values="5;6;5" dur="2.8s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="1;0.65;1" dur="2.8s" repeatCount="indefinite"/>
+  </circle>
   <path d="M1017 109l113-66M1017 109l89 120" stroke="#42D3B4" stroke-opacity="0.35"/>
   <path d="M64 64h34" stroke="#42D3B4" stroke-width="3"/>
   <text x="64" y="151" fill="#F4F7FA" font-family="Inter,Arial,sans-serif" font-size="54" font-weight="650" letter-spacing="-2">Youness Sbia</text>

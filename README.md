@@ -40,15 +40,15 @@
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=SbiaYouness&amp;theme=tokyonight&amp;hide_border=true&amp;background=0B1220&amp;border=0B1220&amp;ring=42D3B4&amp;fire=42D3B4&amp;currStreakLabel=42D3B4&amp;currStreakNum=42D3B4&amp;sideNums=42D3B4&amp;sideLabels=AEBFCC&amp;dates=AEBFCC" alt="Youness Sbia's GitHub contribution streak" />
 </p>
 
-<p align="center"><sub>REPOSITORY SIGNAL &nbsp;·&nbsp; LANGUAGE MIX</sub></p>
+<p align="center"><sub>PUBLIC REPOSITORIES &nbsp;·&nbsp; ALL FORKS INCLUDED</sub></p>
 <p align="center">
   <a href="https://github.com/SbiaYouness"><img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=SbiaYouness&amp;theme=tokyonight&amp;bg_color=0B1220&amp;title_color=42D3B4&amp;text_color=AEBFCC&amp;icon_color=42D3B4&amp;border_color=0B1220&amp;animation=load" alt="Animated GitHub statistics for Youness Sbia" /></a>
-  <a href="https://github.com/SbiaYouness"><img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=SbiaYouness&amp;theme=tokyonight&amp;bg_color=0B1220&amp;title_color=42D3B4&amp;text_color=AEBFCC&amp;icon_color=42D3B4&amp;border_color=0B1220&amp;animation=load" alt="Animated language distribution across Youness Sbia's repositories" /></a>
+  <img width="49%" src="https://raw.githubusercontent.com/SbiaYouness/SbiaYouness/output/profile-repositories.svg" alt="Animated language distribution across all 29 public repositories, including forks" />
 </p>
 
 <p align="center"><sub>CONTRIBUTION ACTIVITY &nbsp;·&nbsp; 12-MONTH VIEW</sub></p>
 <p align="center">
-  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=SbiaYouness&amp;theme=tokyonight&amp;bg_color=0B1220&amp;title_color=42D3B4&amp;text_color=AEBFCC&amp;icon_color=42D3B4&amp;border_color=0B1220&amp;chart_color=42D3B4&amp;animation=draw" alt="Animated full-width GitHub contribution activity and profile summary for Youness Sbia" />
+  <img width="100%" src="https://raw.githubusercontent.com/SbiaYouness/SbiaYouness/output/profile-activity.svg" alt="Animated full-width chart of Youness Sbia's GitHub contributions over the past 12 months" />
 </p>
 
 ---
@@ -114,6 +114,41 @@
     </td>
   </tr>
 </table>
+
+<details>
+  <summary>Browse all 29 public repositories, including 5 forks</summary>
+
+- [ALGO1](https://github.com/SbiaYouness/ALGO1)
+- [AlgoAvance](https://github.com/SbiaYouness/AlgoAvance)
+- [bacplus-whatsapp-bot](https://github.com/SbiaYouness/bacplus-whatsapp-bot)
+- [C4C-BESTSITE](https://github.com/SbiaYouness/C4C-BESTSITE)
+- [Emploi-du-temps](https://github.com/SbiaYouness/Emploi-du-temps)
+- [fancynotes](https://github.com/SbiaYouness/fancynotes)
+- [FRONTEND-Tps](https://github.com/SbiaYouness/FRONTEND-Tps)
+- [game-fractals-STAND](https://github.com/SbiaYouness/game-fractals-STAND)
+- [gitex-300-challenge](https://github.com/SbiaYouness/gitex-300-challenge) · fork
+- [https---github.com-lamprofony-plshtp](https://github.com/SbiaYouness/https---github.com-lamprofony-plshtp)
+- [khobz-market](https://github.com/SbiaYouness/khobz-market)
+- [LaTexCV](https://github.com/SbiaYouness/LaTexCV)
+- [Lyrics-automation](https://github.com/SbiaYouness/Lyrics-automation)
+- [Lyrics-automation-V2](https://github.com/SbiaYouness/Lyrics-automation-V2)
+- [mern-car-rental-app](https://github.com/SbiaYouness/mern-car-rental-app) · fork
+- [plshtp](https://github.com/SbiaYouness/plshtp)
+- [Plushtip](https://github.com/SbiaYouness/Plushtip)
+- [Project-RO-Reseau-SD-WAN](https://github.com/SbiaYouness/Project-RO-Reseau-SD-WAN)
+- [Python-avance](https://github.com/SbiaYouness/Python-avance)
+- [rag-tutorial-v2](https://github.com/SbiaYouness/rag-tutorial-v2) · fork
+- [SbiaYouness](https://github.com/SbiaYouness/SbiaYouness) · profile
+- [sockID](https://github.com/SbiaYouness/sockID)
+- [test](https://github.com/SbiaYouness/test)
+- [tp1-laravel](https://github.com/SbiaYouness/tp1-laravel)
+- [tp2](https://github.com/SbiaYouness/tp2)
+- [tp-laravel-auth](https://github.com/SbiaYouness/tp-laravel-auth)
+- [Verbi](https://github.com/SbiaYouness/Verbi) · fork
+- [voice_assistant_llm](https://github.com/SbiaYouness/voice_assistant_llm) · fork
+- [whatsapp-api](https://github.com/SbiaYouness/whatsapp-api)
+
+</details>
 
 ---
 
